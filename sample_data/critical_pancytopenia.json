@@ -1,0 +1,22 @@
+{
+  "report_id": "LAB-2026-9042",
+  "demographics": {
+    "patient_id": "PT-55109",
+    "name": "Ananya S.",
+    "age": 42,
+    "biological_sex": "F",
+    "medications": [
+      "Heparin IV",
+      "Linezolid"
+    ]
+  },
+  "parameters": {
+    "hemoglobin": 6.4,
+    "wbc": 1.8,
+    "platelets": 34.0,
+    "creatinine": 0.9,
+    "urea": 14.0,
+    "egfr": 88.0,
+    "potassium": 4.1
+  }
+}

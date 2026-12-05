@@ -1,0 +1,23 @@
+{
+  "report_id": "LAB-2026-9044",
+  "demographics": {
+    "patient_id": "PT-10294",
+    "name": "Meera R.",
+    "age": 29,
+    "biological_sex": "F",
+    "medications": []
+  },
+  "parameters": {
+    "hemoglobin": 13.4,
+    "wbc": 6.8,
+    "platelets": 265.0,
+    "creatinine": 0.78,
+    "urea": 12.0,
+    "egfr": 104.0,
+    "potassium": 4.2,
+    "alt": 22.0,
+    "ast": 20.0,
+    "total_bilirubin": 0.6,
+    "albumin": 4.3
+  }
+}

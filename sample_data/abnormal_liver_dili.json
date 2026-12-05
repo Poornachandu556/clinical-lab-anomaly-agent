@@ -1,0 +1,22 @@
+{
+  "report_id": "LAB-2026-9043",
+  "demographics": {
+    "patient_id": "PT-30921",
+    "name": "Vikram M.",
+    "age": 54,
+    "biological_sex": "M",
+    "medications": [
+      "Atorvastatin 40mg",
+      "Acetaminophen"
+    ]
+  },
+  "parameters": {
+    "hemoglobin": 14.5,
+    "wbc": 7.1,
+    "platelets": 245.0,
+    "alt": 240.0,
+    "ast": 195.0,
+    "total_bilirubin": 2.6,
+    "albumin": 3.3
+  }
+}

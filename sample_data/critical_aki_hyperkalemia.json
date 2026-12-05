@@ -1,0 +1,26 @@
+{
+  "report_id": "LAB-2026-9041",
+  "demographics": {
+    "patient_id": "PT-88412",
+    "name": "Rajesh K.",
+    "age": 68,
+    "biological_sex": "M",
+    "medications": [
+      "Lisinopril 10mg",
+      "Ibuprofen 400mg"
+    ]
+  },
+  "parameters": {
+    "hemoglobin": 12.8,
+    "wbc": 8.4,
+    "platelets": 210.0,
+    "creatinine": 4.8,
+    "urea": 112.0,
+    "egfr": 12.0,
+    "potassium": 6.5,
+    "alt": 32.0,
+    "ast": 29.0,
+    "total_bilirubin": 0.8,
+    "albumin": 3.8
+  }
+}
